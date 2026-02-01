@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <nav class="sidebar">
+      <div class="logo-container">
+        <img src="logo-light.svg" alt="Kanban Logo" class="logo-desktop">
+      </div>
+      
+      <div class="nav-content">
+        <h4>ALL BOARDS (1)</h4>
+        <button class="board-btn active">
+           <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg" style="margin-right: 12px;"><path d="M0 2.889A2.889 2.889 0 0 1 2.889 0H13.11A2.889 2.889 0 0 1 16 2.889V13.11A2.888 2.888 0 0 1 13.111 16H2.89A2.889 2.889 0 0 1 0 13.111V2.889ZM2.222 2.889v10.222c0 .369.3.667.667.667h2.667V2.222H2.889a.667.667 0 0 0-.667.667Zm5.334 11.111H13.11a.667.667 0 0 0 .667-.667V2.222H7.556v11.778Z" fill="currentColor"/></svg>
+           Launch Career
+        </button>
+      </div>
+    </nav>
+
+    <div class="main-content">
+      <header class="top-header">
+        <div class="header-left">
+          <img src="favicon.svg" alt="Logo Icon" class="logo-mobile">
+          <h2>Launch Career</h2>
+          <svg class="mobile-chevron" width="10" height="7" xmlns="http://www.w3.org/2000/svg"><path d="m1 1 4 4 4-4" stroke="#635FC7" stroke-width="2" fill="none" fill-rule="evenodd"/></svg>
+        </div>
+      </header>
+
+      <main class="board-columns">
+        <section class="column">
+          <h4 class="column-title"><span class="dot todo"></span>TODO (4)</h4>
+          <div class="task-card">Launch Epic Career 🚀</div>
+          <div class="task-card">Conquer React ⚛️</div>
+          <div class="task-card">Understand Databases ⚙️</div>
+          <div class="task-card">Crush Frameworks 🖼️</div>
+        </section>
+
+        <section class="column">
+          <h4 class="column-title"><span class="dot doing"></span>DOING (3)</h4>
+          <div class="task-card">Master JavaScript 💛</div>
+          <div class="task-card">Never Give Up 🏆</div>
+          <div class="task-card">Keep on Going 🏁</div>
+        </section>
+
+        <section class="column">
+          <h4 class="column-title"><span class="dot done"></span>DONE (3)</h4>
+          <div class="task-card">Explore ES6 Features 🚀</div>
+          <div class="task-card">Build Portfolio Projects 🛠️</div>
+          <div class="task-card">Have Fun 🥳</div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>

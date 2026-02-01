@@ -1,0 +1,174 @@
+/* --- Global Resets --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #f4f7fd;
+  color: #000112;
+}
+
+/* --- Layout Wrapper --- */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* --- Sidebar (Desktop) --- */
+.sidebar {
+  width: 300px;
+  background-color: #ffffff;
+  border-right: 1px solid #e4ebfa;
+  display: flex;
+  flex-direction: column;
+  padding-top: 32px;
+  flex-shrink: 0;
+}
+
+.logo-container {
+  padding: 0 32px 50px;
+}
+
+.logo-desktop {
+  width: 150px;
+  display: block;
+}
+
+.logo-mobile, .mobile-chevron {
+  display: none; /* Hidden on desktop */
+}
+
+.nav-content h4 {
+  color: #828fa3;
+  font-size: 12px;
+  letter-spacing: 2.4px;
+  padding-left: 32px;
+  margin-bottom: 20px;
+}
+
+.board-btn {
+  width: 276px;
+  border: none;
+  background: transparent;
+  padding: 15px 32px;
+  border-radius: 0 100px 100px 0;
+  text-align: left;
+  font-weight: bold;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #828fa3;
+}
+
+.board-btn.active {
+  background-color: #635fc7;
+  color: #ffffff;
+}
+
+/* --- Main Area & Header --- */
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f7fd;
+}
+
+.top-header {
+  height: 96px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  border-bottom: 1px solid #e4ebfa;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.top-header h2 {
+  font-size: 24px;
+}
+
+/* --- Kanban Columns --- */
+.board-columns {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  overflow-x: auto;
+  flex-grow: 1;
+}
+
+.column {
+  min-width: 280px;
+}
+
+.column-title {
+  display: flex;
+  align-items: center;
+  color: #828fa3;
+  font-size: 12px;
+  letter-spacing: 2.4px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+/* Status Dots */
+.dot {
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+.todo { background-color: #49c4e5; }
+.doing { background-color: #8471f2; }
+.done { background-color: #67e2ae; }
+
+/* --- Task Cards --- */
+.task-card {
+  background-color: #ffffff;
+  padding: 23px 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(54, 78, 126, 0.1);
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* --- MOBILE RESPONSIVE (Breaking point 670px) --- */
+@media (max-width: 670px) {
+  .sidebar {
+    display: none; /* Sidebar removed on mobile as per your photo */
+  }
+
+  .logo-mobile {
+    display: block;
+    width: 24px;
+  }
+
+  .mobile-chevron {
+    display: block;
+    margin-left: 8px;
+  }
+
+  .top-header {
+    height: 64px;
+    padding: 0 16px;
+  }
+
+  .top-header h2 {
+    font-size: 18px;
+  }
+
+  .board-columns {
+    flex-direction: column; /* Columns stack vertically */
+    overflow-y: auto;
+  }
+}
