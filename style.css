@@ -145,7 +145,7 @@ body {
 /* --- MOBILE RESPONSIVE (Breaking point 670px) --- */
 @media (max-width: 670px) {
   .sidebar {
-    display: none; /* Sidebar removed on mobile as per your photo */
+    display: none;
   }
 
   .logo-mobile {
